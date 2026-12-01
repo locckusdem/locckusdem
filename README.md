@@ -31,15 +31,15 @@ I'm looking for my first role as a **SOC / Blue Team analyst**. My background is
 
 #### 🛡️ [Azure Deception & Kernel Telemetry Lab](https://github.com/locckusdem/azure-deception-telemetry-lab)
 Catches an intruder who already has valid credentials: an `auditd` honeytoken and passive honeyports trigger automatic PAM-level containment of the account that touched them, plus a forensic ticket mapped to ISO/IEC 27001 and NIST CSF 2.0, all in a zero-dependency Python daemon using ~10 MB of RAM.
-<br><sub>`Python` · `auditd` · `Detection & response` · tests + CI</sub>
+<br><sub>Python · auditd · Detection & response · tests + CI</sub>
 
 #### 🧪 [Proxmox Isolated Security Lab](https://github.com/locckusdem/proxmox-isolated-lab)
 An offline cyber range on a recycled IBM server: attacker, Windows and Linux templates, one-command lab cloning, and a script that proves the lab network has no way out. Includes the hardware audit that found where half the RAM went.
-<br><sub>`Proxmox VE` · `KVM` · `Bash` · `Network isolation` · tests + CI</sub>
+<br><sub>Proxmox VE · KVM · Bash · Network isolation · tests + CI</sub>
 
 #### 💾 [Legacy Windows 7 Nightly Backup](https://github.com/locckusdem/legacy-win7-backup)
 A real 3-2-1 backup I built and run for a small office on an old Windows 7 machine with no budget: Robocopy to a local mirror, client-side encrypted sync with `rclone crypt` to any backend, push alerts, and an abort-before-upload rule so a bad night never overwrites a good backup.
-<br><sub>`cmd.exe` · `Robocopy` · `rclone crypt` · `ntfy` · in production</sub>
+<br><sub>cmd.exe · Robocopy · rclone crypt · ntfy · in production</sub>
 
 #### 📝 [Cybersecurity Write-ups](https://github.com/locckusdem/cybersecurity-writeups)
 Investigations written as SOC reports: summary, IOCs, MITRE ATT&CK, **detection opportunities** and lessons learned.
