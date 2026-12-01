@@ -1,10 +1,10 @@
 # 👋 Hey, I'm Lucio
 
-<a href="https://github.com/locckusdem"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1400&color=58A6FF&vCenter=true&width=640&height=28&lines=locckus%40homelab%3A~%24+whoami+%E2%86%92+Information+Systems+Eng.+%2F%2F+UTN;Linux+Internals+%C2%B7+Defensive+Telemetry+%C2%B7+SOAR+Automation" alt="Terminal status" /></a>
+<a href="https://github.com/locckusdem"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1400&color=58A6FF&vCenter=true&width=640&height=28&lines=locckus%40homelab%3A~%24+whoami+%E2%86%92+Information+Systems+Eng.+student+%2F%2F+UTN;Blue+Team+%C2%B7+Detection+%26+Response+%C2%B7+Linux+%C2%B7+Homelab" alt="Terminal status" /></a>
 
-I like understanding how systems work under the hood—from low-level packet flow and Linux internals to breaking, automating, and fixing things in my own lab. I prefer reproducible setups, hands-on evidence, and command-line automation over manual checklists.
+I like understanding how systems work under the hood, from packet flow and Linux internals to breaking, automating and fixing things in my own lab. I prefer reproducible setups, hands-on evidence and command-line automation over manual checklists.
 
----
+I'm looking for my first role as a **SOC / Blue Team analyst**. My background is hands-on: I keep real systems backed up and running, and I build labs to attack and defend on purpose.
 
 ### 🔗 Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-212C42?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucio-angel-7958a7299)
@@ -17,20 +17,50 @@ I like understanding how systems work under the hood—from low-level packet flo
 
 | Area | Focus & Setup |
 | :--- | :--- |
-| **🎓 Education & Research** | 3rd-year Information Systems Engineering at UTN. Researcher at Cybersecurity Research Group (GIC - UTN FRLP). Applied Cybersecurity Diploma graduate. |
-| **🐧 Daily Drivers** | Fedora Linux (Hyprland) & Windows 11 on custom AMD desktop. Debian on lab servers. Terminal-first workflow. |
-| **🏗️ Homelab & Infra** | Proxmox VE hypervisor, LXC containers, Docker setups, virtualized networks (pfSense/isolated VLANs), automated backups with Rclone/Robocopy. |
-| **🛡️ Security & Defense** | Defensive telemetry, kernel logging (`auditd`), deception technology/honeypots, network auditing (Wireshark, Nmap), and system hardening. |
-| **🛠️ Tooling & Code** | Bash scripting, Python for automation and socket interactions, C fundamentals, Git, Docker, and system troubleshooting. |
-| **🧠 Cares about** | Evidence-based security, root-cause troubleshooting, open-source infrastructure, privacy rights, and thorough documentation. |
+| **🎓 Education & Research** | 3rd-year Information Systems Engineering at UTN FRLP. Researcher at the Cybersecurity Research Group (GIC). Applied Cybersecurity Diploma (9 months), graduated with a 10/10. |
+| **🛡️ Security & Defense** | Deception technology (`auditd` honeytokens, honeyports), automated containment, incident triage, MITRE ATT&CK mapping, Sigma, Wireshark, Nmap, Linux hardening. |
+| **🏗️ Homelab & Infra** | Proxmox VE (KVM VMs and LXC containers), isolated lab networks, Docker, encrypted off-site backups with rclone and Robocopy, Windows and Linux administration. |
+| **🌐 Networking** | TCP/IP, network segmentation, tunneling and pivoting with Ligolo-ng. |
+| **🛠️ Tooling & Code** | Bash, Python for automation and sockets, C fundamentals, Git, Docker for university software projects. |
+| **🐧 Daily Drivers** | Fedora Linux (Hyprland) and Windows 11 on a custom AMD desktop, Debian on servers. Remote support with RustDesk (open source; moved from AnyDesk after constant license disconnects). |
+| **🧠 Cares about** | Evidence-based security, root-cause troubleshooting, open-source infrastructure, privacy and documentation that tells the truth about limitations. |
 
 ---
 
-### 📂 Featured Labs & Projects
+### 📂 Featured projects
 
-- 🛡️ **[Azure Deception & Kernel Telemetry](https://github.com/locckusdem/azure-deception-telemetry-lab):** Assume Breach deception & lightweight SOAR lab combining `auditd` honeytokens, passive TCP honeyports, automated PAM containment, and ISO 27001 / NIST CSF 2.0 incident ticketing.
-- ⚙️ **Automated Cloud Backup Pipeline:** Resilient backup automation scripts using Robocopy and Rclone syncing local infrastructure to remote cloud storage on a Windows Server.
-- 🔬 **Network Pivoting & Lab Environments:** Virtualized multi-segment network testing with Proxmox, WireGuard/Ligolo-ng, and firewall isolation.
+#### 🛡️ [Azure Deception & Kernel Telemetry Lab](https://github.com/locckusdem/azure-deception-telemetry-lab)
+Catches an intruder who already has valid credentials: an `auditd` honeytoken and passive honeyports trigger automatic PAM-level containment of the account that touched them, plus a forensic ticket mapped to ISO/IEC 27001 and NIST CSF 2.0, all in a zero-dependency Python daemon using ~10 MB of RAM.
+<br><sub>`Python` · `auditd` · `Detection & response` · tests + CI</sub>
+
+#### 🧪 [Proxmox Isolated Security Lab](https://github.com/locckusdem/proxmox-isolated-lab)
+An offline cyber range on a recycled IBM server: attacker, Windows and Linux templates, one-command lab cloning, and a script that proves the lab network has no way out. Includes the hardware audit that found where half the RAM went.
+<br><sub>`Proxmox VE` · `KVM` · `Bash` · `Network isolation` · tests + CI</sub>
+
+#### 💾 [Legacy Windows 7 Nightly Backup](https://github.com/locckusdem/legacy-win7-backup)
+A real 3-2-1 backup I built and run for a small office on an old Windows 7 machine with no budget: Robocopy to a local mirror, client-side encrypted sync with `rclone crypt` to any backend, push alerts, and an abort-before-upload rule so a bad night never overwrites a good backup.
+<br><sub>`cmd.exe` · `Robocopy` · `rclone crypt` · `ntfy` · in production</sub>
+
+#### 📝 [Cybersecurity Write-ups](https://github.com/locckusdem/cybersecurity-writeups)
+Investigations written as SOC reports: summary, IOCs, MITRE ATT&CK, **detection opportunities** and lessons learned.
 
 ---
-*“If you break it, understand why it broke, document the fix, and automate the prevention.”*
+
+### 🎤 Talks
+
+- **FoCo 2026** (Universidad de Buenos Aires, November 2026), on behalf of GIC: *"Hackeando la mente del atacante: tecnologías de engaño y respuesta en tiempo real"* (Hacking the attacker's mind: deception technology and real-time response). Assume Breach, honeytokens and automated containment, built on the Azure lab above.
+
+### 📰 Latest write-ups
+
+| Date | Case | Platform | Focus |
+| :--- | :--- | :--- | :--- |
+| Oct 2026 | [LummaStealer: "Just a VPN Login"](https://github.com/locckusdem/cybersecurity-writeups/blob/main/blue-team/2026-10-thm-just-a-vpn-login.md) | TryHackMe | Infostealer triage, ATT&CK, Sigma detection |
+
+### 🔨 Now breaking
+
+- [ ] A pivoting lab on the Proxmox range with Ligolo-ng, reproducible end to end
+- [ ] A SIEM (Wazuh) in the lab, ingesting the honeytoken and honeyport alerts
+- [ ] A self-hosted RustDesk relay, instead of the public servers I use today
+
+---
+*"If you break it, understand why it broke, document the fix, and automate the prevention."*
