@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Lucio
 
-<img src="assets/neofetch.svg" alt="neofetch-style card: locckus@homelab. Role: Information Systems Eng. student at UTN FRLP. Focus: Blue Team, detection and response. Research: GIC. Homelab: Proxmox VE, KVM, LXC, Docker. OS: Fedora Linux (Hyprland), Windows 11, Debian. Shell: bash, PowerShell, Python. TryHackMe: Top 7%. Status: looking for a SOC / Blue Team role." width="860">
+<img src="assets/neofetch.svg" alt="neofetch-style card: locckus@homelab. Role: Information Systems Eng. student at UTN FRLP. Focus: Blue Team, detection and response. Research: GIC. Homelab: Proxmox VE, KVM, LXC, Docker. OS: Fedora Linux (Hyprland), Windows 11, Debian. Shell: bash, PowerShell, Python. Uptime: 3+ years in IT support. Status: looking for a SOC / Blue Team role." width="860">
 
 I like understanding how systems work under the hood, from packet flow and Linux internals to breaking, automating and fixing things in my own lab. I prefer reproducible setups, hands-on evidence and command-line automation over manual checklists.
 
