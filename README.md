@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Lucio
 
-<a href="https://github.com/locckusdem"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1400&color=58A6FF&vCenter=true&width=640&height=28&lines=locckus%40homelab%3A~%24+whoami+%E2%86%92+Information+Systems+Eng.+student+%2F%2F+UTN;Blue+Team+%C2%B7+Detection+%26+Response+%C2%B7+Linux+%C2%B7+Homelab" alt="Terminal status" /></a>
+<img src="assets/neofetch.svg" alt="neofetch-style card: locckus@homelab. Role: Information Systems Eng. student at UTN FRLP. Focus: Blue Team, detection and response. Research: GIC. Homelab: Proxmox VE, KVM, LXC, Docker. OS: Fedora Linux (Hyprland), Windows 11, Debian. Shell: bash, PowerShell, Python. TryHackMe: Top 7%. Status: looking for a SOC / Blue Team role." width="860">
 
 I like understanding how systems work under the hood, from packet flow and Linux internals to breaking, automating and fixing things in my own lab. I prefer reproducible setups, hands-on evidence and command-line automation over manual checklists.
 
