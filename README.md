@@ -11,6 +11,8 @@ I'm looking for my first role as a **SOC / Blue Team analyst**. My background is
 [![Gmail](https://img.shields.io/badge/Gmail-212C42?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luciobartolomeangel@gmail.com)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/locckus)
 
+<a href="https://tryhackme.com/p/locckus"><img src="https://cdn-images.tryhackme.com/public-profile/locckus/badge-dark-da84e752458e.png" alt="locckus's TryHackMe badge: Top 7%" width="360"></a>
+
 ---
 
 ### 🧭 At a glance
