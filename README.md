@@ -27,6 +27,23 @@ I'm looking for my first role as a **SOC / Blue Team analyst**. My background is
 | **🐧 Daily Drivers** | Fedora Linux (Hyprland) and Windows 11 on a custom AMD desktop, Debian on servers. Remote support with RustDesk (open source; moved from AnyDesk after constant license disconnects). |
 | **🧠 Cares about** | Evidence-based security, root-cause troubleshooting, open-source infrastructure, privacy and documentation that tells the truth about limitations. |
 
+<details>
+<summary><b>📜 <code>git log --oneline career</code></b></summary>
+
+```diff
+$ git log --oneline career
++ a1f3c9e  2026-11  talk: speaker at FoCo 2026 (UBA), deception & real-time response
++ 7be21d4  2026-11  win: 1st place UTN FRLP site, HACKLAB 2026 International
++ 4c90e1a  2026-11  cert: Applied Cybersecurity Diploma (UTN), graduated 10/10
++ 93d2b7f  2026-05  community: mentor at CyberTech Women Hackathon (UNAD)
++ 5e08f6c  2026-03  job: Junior SysAdmin at Ruca Panel
++ 2d7a0b3  2025-06  research: joined GIC, Cybersecurity Research Group (UTN)
++ 0c4e9f2  2023-10  job: started freelance IT support for offices & SMBs
++ 1a2b3c4  2023-04  init: Information Systems Engineering at UTN FRLP
+```
+
+</details>
+
 ---
 
 ### 📂 Featured projects
