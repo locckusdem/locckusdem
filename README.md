@@ -81,5 +81,25 @@ Investigations written as SOC reports: summary, IOCs, MITRE ATT&CK, **detection 
 - [ ] A SIEM (Wazuh) in the lab, ingesting the honeytoken and honeyport alerts
 - [ ] A self-hosted RustDesk relay, instead of the public servers I use today
 
+<details>
+<summary>🐧 <code>sudo cat /etc/motd</code></summary>
+
+```text
+$ sudo cat /etc/motd
+    __                __             
+   / /___  __________/ /____  _______
+  / / __ \/ ___/ ___/ //_/ / / / ___/
+ / / /_/ / /__/ /__/ ,< / /_/ (__  ) 
+/_/\____/\___/\___/_/|_|\__,_/____/
+
+  Welcome to locckus@homelab.
+  Authorized users only. Careful what you open:
+  any file around here could be a honeytoken.
+
+  Last login: just now, from a curious browser
+```
+
+</details>
+
 ---
 *"If you break it, understand why it broke, document the fix, and automate the prevention."*
