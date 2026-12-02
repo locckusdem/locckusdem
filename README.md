@@ -23,7 +23,7 @@ I'm looking for my first role as a **SOC / Blue Team analyst**. My background is
 | **🛡️ Security & Defense** | Deception technology (`auditd` honeytokens, honeyports), automated containment, incident triage, MITRE ATT&CK mapping, Sigma, Wireshark, Nmap, Linux hardening. |
 | **🏗️ Homelab & Infra** | Proxmox VE (KVM VMs and LXC containers), isolated lab networks, Docker, encrypted off-site backups with rclone and Robocopy, Windows and Linux administration. |
 | **🌐 Networking** | TCP/IP, network segmentation, tunneling and pivoting with Ligolo-ng. |
-| **🛠️ Tooling & Code** | Bash, Python for automation and sockets, C fundamentals, Git, Docker for university software projects. |
+| **🛠️ Tooling & Code** | Bash, Python for automation and sockets, C fundamentals, Git, Docker for university software projects ([roadmap-cursos](https://github.com/locckusdem/roadmap-cursos): React, FastAPI and PostgreSQL with Docker Compose). |
 | **🐧 Daily Drivers** | Fedora Linux (Hyprland) and Windows 11 on a custom AMD desktop, Debian on servers. Remote support with RustDesk (open source; moved from AnyDesk after constant license disconnects). |
 | **🧠 Cares about** | Evidence-based security, root-cause troubleshooting, open-source infrastructure, privacy and documentation that tells the truth about limitations. |
 
